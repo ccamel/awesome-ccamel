@@ -168,7 +168,6 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [systemd/systemd](https://github.com/systemd/systemd) - The systemd System and Service Manager 
 - [timescale/pg_prometheus](https://github.com/timescale/pg_prometheus) - PostgreSQL extension for Prometheus data
 - [timescale/timescaledb](https://github.com/timescale/timescaledb) - A time-series database for high-performance real-time analytics packaged as a Postgres extension
-- [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) - A compact, efficient Prolog interpreter written in plain old C.
 - [util-linux/util-linux](https://github.com/util-linux/util-linux) - 
 - [wasm3/wasm3](https://github.com/wasm3/wasm3) - 🚀 A fast WebAssembly interpreter and the most universal WASM runtime
 
@@ -316,6 +315,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 
 ## Elixir
 
+- [GearFlowDev/desk-actor-protocol](https://github.com/GearFlowDev/desk-actor-protocol) - Actor Federation Protocol (AFP) for autonomous agent nodes in distributed systems. Actors communicate exclusively through inbox messages.
 - [LoamStudios/courgette](https://github.com/LoamStudios/courgette) - A TUI library for Elixir
 - [adoptoposs/adoptoposs](https://github.com/adoptoposs/adoptoposs) - Finding co-maintainers for your open source software project.
 - [alxcsx/exil_elixir_implemented_lisp](https://github.com/alxcsx/exil_elixir_implemented_lisp) - 
@@ -2503,7 +2503,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [hmdfrds/focal.nvim](https://github.com/hmdfrds/focal.nvim) - Image hover previews for Neo-tree, Oil, Nvim-tree, Snacks, and Mini.files.
 - [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).
 - [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) - Quickstart configs for Nvim LSP
-- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode in the flow that you already know.
+- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.
 - [nvim-mini/mini.surround](https://github.com/nvim-mini/mini.surround) - Neovim Lua plugin with fast and feature-rich surround actions. Part of 'mini.nvim' library.
 - [penso/kickstart.nvim](https://github.com/penso/kickstart.nvim) - My neovim configuration based from kickstart.nvim
 - [phillipi/pix2pix](https://github.com/phillipi/pix2pix) - Image-to-image translation with conditional adversarial nets
@@ -2661,6 +2661,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [ciao-lang/ciao](https://github.com/ciao-lang/ciao) - Ciao is a modern Prolog implementation that builds up from a logic-based simple kernel designed to be portable, extensible, and modular.
 - [no382001/slab](https://github.com/no382001/slab) - A stack-based VM with sets,  a Prolog-compiled, s-expression-flavored language with static types, effect inference and basic optimizations.
 - [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) - TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff, and query your data with Datalog.
+- [trealla-prolog/trealla-prolog](https://github.com/trealla-prolog/trealla-prolog) - A compact, efficient Prolog interpreter written in plain old C.
 
 ## PureScript
 
@@ -3006,11 +3007,11 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [saulpw/visidata](https://github.com/saulpw/visidata) - A terminal spreadsheet multitool for discovering and arranging data
 - [scrtlabs/secret-sdk-python](https://github.com/scrtlabs/secret-sdk-python) - Python library to interact with Secret Network on Cosmos
 - [seanluong/cookiecutter-python-cli](https://github.com/seanluong/cookiecutter-python-cli) - A cookiecutter template for creating a Python CLI application using click
-- [securo-finance/securo](https://github.com/securo-finance/securo) - Open-source personal finance manager. Self-hosted, privacy-first.
+- [securo-finance/securo](https://github.com/securo-finance/securo) - a simple finance platform to help people and companies achieve their financial goals
 - [sei-protocol/chain-registry](https://github.com/sei-protocol/chain-registry) - 
 - [shantanugoel/ask-jev-skill](https://github.com/shantanugoel/ask-jev-skill) - Skill for Hermes, and other agents, to ask typesafe's jev
 - [shekhargulati/python-flask-docker-hello-world](https://github.com/shekhargulati/python-flask-docker-hello-world) - Hello world Python Flask application Dockerized
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [skonik/docker-compose-diagram](https://github.com/skonik/docker-compose-diagram) - 🐳docker-compose + 🎨diagrams = docker-compose-diagram 🐳🎨
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
@@ -4775,7 +4776,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [TurpinT/TurpinT](https://github.com/TurpinT/TurpinT) - 
 - [VirtusLab/scala-skill](https://github.com/VirtusLab/scala-skill) - Claude Code & Codex Scala Skills: generate direct-style applications with use-case driven guides
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
+- [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) - A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞
 - [Voronenko/awesome-plantuml](https://github.com/Voronenko/awesome-plantuml) - 
 - [WebAssembly/design](https://github.com/WebAssembly/design) - WebAssembly Design Documents
 - [aaronmbos/monocode](https://github.com/aaronmbos/monocode) - A font for code.
