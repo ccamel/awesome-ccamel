@@ -295,6 +295,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 ## Common Lisp
 
 - [40ants/openrpc](https://github.com/40ants/openrpc) - OpenRPC implementation for Common Lisp
+- [LispMachineLab/lispm-kernel](https://github.com/LispMachineLab/lispm-kernel) - Common Lisp (SBCL) runtime kernel and core primitives (exec, local HTTP, WebSocket) for LispM.
 
 ## Dart
 
@@ -3171,7 +3172,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [EntropicLabs/cw-rewards](https://github.com/EntropicLabs/cw-rewards) - 
 - [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) - Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, commit what changed as deduplicated checkpoints, then branch, rewind or merge. 
 - [EspressoSystems/hyperplonk](https://github.com/EspressoSystems/hyperplonk) - 
-- [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) - Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
+- [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) - Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 - [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) - 3D and 2D game engine written in Rust
 - [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) - Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).
 - [GitoxideLabs/cargo-smart-release](https://github.com/GitoxideLabs/cargo-smart-release) - Release complex cargo-workspaces automatically with changelog generation, used by `gitoxide`
@@ -3463,7 +3464,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [leptos-rs/leptos](https://github.com/leptos-rs/leptos) - Build fast web applications with Rust.
 - [lfdt-ibc/ibc-contracts](https://github.com/lfdt-ibc/ibc-contracts) - This is a solidity implementation of IBC v2.
 - [liamzebedee/tendermint-rs](https://github.com/liamzebedee/tendermint-rs) - A minimal reimplementation of Tendermint in Rust
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [linkerd/linkerd2-proxy](https://github.com/linkerd/linkerd2-proxy) - A purpose-built proxy for the Linkerd service mesh. Written in Rust.
 - [linux-credentials/oo7](https://github.com/linux-credentials/oo7) - James Bond went on a new mission as a Secret Service provider
 - [lita-xyz/rust-examples](https://github.com/lita-xyz/rust-examples) - 
@@ -3734,6 +3735,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
 - [zeroclaw-labs/zeroclaw-plugins](https://github.com/zeroclaw-labs/zeroclaw-plugins) - Official plugin registry for ZeroClaw — zeroclaw plugin search/install
 - [zesterer/chumsky](https://github.com/zesterer/chumsky) - [Chumsky has moved to Codeberg!] Write expressive, high-performance parsers with ease.
+- [zev-lang/zev](https://github.com/zev-lang/zev) - Zev is a general-purpose systems programming language designed from the ground up for clarity, compile-time memory safety without lifetime soup.
 - [zwilias/elm-json](https://github.com/zwilias/elm-json) - Install, upgrade and uninstall Elm dependencies
 
 ## SCSS
@@ -4745,7 +4747,7 @@ Automatically generated with ❤️ by [Create My Awesome](https://github.com/ma
 - [AbstractSDK/awesome-abstract](https://github.com/AbstractSDK/awesome-abstract) - 😎 Curated list of tools, contracts, and projects built with, for, or by Abstract
 - [AhmadJeddi/GitHub-Markdown-Cheat-Sheet](https://github.com/AhmadJeddi/GitHub-Markdown-Cheat-Sheet) - A practical cheat sheet for GitHub Markdown, including GFM, GitHub features, HTML, README formatting, and more.
 - [AnatolianTeam/OKP4-Nemeton-Program](https://github.com/AnatolianTeam/OKP4-Nemeton-Program) - Everything is about OKP4 Nemeton Program
-- [Anil-matcha/Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) - Seedance 2.6 API: release status, reported specs and Python guide via MuAPI
+- [Anil-matcha/Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) - Seedance 2.6 API: Python guide for text, image, first/last frame and reference to video, video edit and extend via MuAPI
 - [Avyayalaya/awesome-apm](https://github.com/Avyayalaya/awesome-apm) - Curated index of APM-native packages — install one marketplace, search and install across the APM ecosystem
 - [BccNodes/BccNodes](https://github.com/BccNodes/BccNodes) - 
 - [BccNodes/okp4-nemeton-testnet](https://github.com/BccNodes/okp4-nemeton-testnet) - 
